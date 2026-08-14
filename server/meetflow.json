@@ -1,0 +1,127 @@
+{
+  "users": [
+    {
+      "id": "usr_host_01",
+      "name": "Alex Rivera",
+      "email": "host@meetflow.com",
+      "password": "$2a$10$uF1Nu3/f1rEsQF83AgrWUe6Ilx08kDdG.c5Zz7WREN00tzlfUndHO",
+      "role": "user",
+      "account_status": "active",
+      "profile_image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=250&q=80",
+      "created_at": "2026-08-14T05:52:19.084Z",
+      "updated_at": "2026-08-14T05:52:19.084Z"
+    },
+    {
+      "id": "usr_admin_01",
+      "name": "Sarah Connor",
+      "email": "admin@meetflow.com",
+      "password": "$2a$10$uF1Nu3/f1rEsQF83AgrWUeOxPlj8GWwLL5TR1E/T4VGx0mqyH3U1K",
+      "role": "admin",
+      "account_status": "active",
+      "profile_image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=250&q=80",
+      "created_at": "2026-08-14T05:52:19.084Z",
+      "updated_at": "2026-08-14T05:52:19.084Z"
+    },
+    {
+      "id": "usr_demo_02",
+      "name": "Michael Chen",
+      "email": "michael@meetflow.com",
+      "password": "$2a$10$uF1Nu3/f1rEsQF83AgrWUe6Ilx08kDdG.c5Zz7WREN00tzlfUndHO",
+      "role": "user",
+      "account_status": "active",
+      "profile_image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=250&q=80",
+      "created_at": "2026-08-14T05:52:19.084Z",
+      "updated_at": "2026-08-14T05:52:19.084Z"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "prf_01",
+      "user_id": "usr_host_01",
+      "timezone": "America/New_York",
+      "language": "en",
+      "default_mic": "default",
+      "default_cam": "default",
+      "notifications_enabled": true
+    },
+    {
+      "id": "prf_02",
+      "user_id": "usr_admin_01",
+      "timezone": "UTC",
+      "language": "en",
+      "default_mic": "default",
+      "default_cam": "default",
+      "notifications_enabled": true
+    },
+    {
+      "id": "prf_03",
+      "user_id": "usr_demo_02",
+      "timezone": "America/Los_Angeles",
+      "language": "en",
+      "default_mic": "default",
+      "default_cam": "default",
+      "notifications_enabled": true
+    }
+  ],
+  "meetings": [
+    {
+      "id": "mtg_demo_01",
+      "meeting_code": "meet-sync-tech-901",
+      "title": "Weekly Tech Sync & Architecture Review",
+      "description": "Discussing WebRTC infrastructure, backend roadmap, and Q3 deployment.",
+      "host_id": "usr_host_01",
+      "scheduled_date": "2026-08-15",
+      "start_time": "14:00",
+      "duration": 45,
+      "timezone": "America/New_York",
+      "password": "",
+      "waiting_room": true,
+      "participant_mic_enabled": true,
+      "participant_cam_enabled": true,
+      "status": "scheduled",
+      "is_locked": false,
+      "created_at": "2026-08-14T05:52:19.084Z",
+      "updated_at": "2026-08-14T05:52:19.084Z"
+    },
+    {
+      "id": "mtg_demo_02",
+      "meeting_code": "meet-prod-launch-404",
+      "title": "MeetFlow Product Demo & Feedback",
+      "description": "Interactive demo of video features, chat, and host tools.",
+      "host_id": "usr_host_01",
+      "scheduled_date": "2026-08-14",
+      "start_time": "10:00",
+      "duration": 30,
+      "timezone": "America/New_York",
+      "password": "123",
+      "waiting_room": false,
+      "participant_mic_enabled": true,
+      "participant_cam_enabled": true,
+      "status": "scheduled",
+      "is_locked": false,
+      "created_at": "2026-08-14T05:52:19.084Z",
+      "updated_at": "2026-08-14T05:52:19.084Z"
+    }
+  ],
+  "meeting_participants": [],
+  "meeting_chats": [],
+  "notifications": [],
+  "audit_logs": [
+    {
+      "id": "aud_01",
+      "user_id": "usr_admin_01",
+      "action": "SYSTEM_INITIALIZED",
+      "details": "MeetFlow database initialized with security policies.",
+      "ip": "127.0.0.1",
+      "created_at": "2026-08-14T05:52:19.084Z"
+    },
+    {
+      "id": "aud_02",
+      "user_id": "usr_host_01",
+      "action": "MEETING_CREATED",
+      "details": "Created scheduled meeting: Weekly Tech Sync",
+      "ip": "127.0.0.1",
+      "created_at": "2026-08-14T05:52:19.084Z"
+    }
+  ]
+}
